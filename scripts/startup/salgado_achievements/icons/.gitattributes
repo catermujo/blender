@@ -1,0 +1,2 @@
+# Keep these small icons in Git so this public fork can publish them.
+*.png -filter -diff -merge -text
